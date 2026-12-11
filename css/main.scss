@@ -132,21 +132,35 @@ pubtit {
 }
 
 /* Alumni: one compact line per person */
+.alumni-group {
+	margin: 8px 0 6px;
+	color: #666;
+	font-size: 14px;
+	font-weight: bold;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+/* columns sized to the longest entry, so nothing wraps and rows stay aligned */
 .alumni-list {
 	list-style: none;
 	padding: 0;
-	margin: 4px 0 40px;
+	margin: 0 0 32px;
 	border-top: 1px solid #e5e5e5;
+	display: grid;
+	grid-template-columns: max-content max-content 1fr;
+	column-gap: 24px;
 }
 
 .alumni-item {
+	grid-column: 1 / -1;
 	display: grid;
-	grid-template-columns: 330px 170px 1fr;
-	column-gap: 20px;
+	grid-template-columns: subgrid;
 	align-items: center;
 	padding: 10px 4px;
 	border-bottom: 1px solid #eee;
 	line-height: 1.4;
+	white-space: nowrap;
 }
 
 .alumni-affiliation {
@@ -175,7 +189,9 @@ pubtit {
 }
 
 @media (max-width: 767px) {
+	.alumni-list { display: block; }
 	.alumni-item {
+		white-space: normal;
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;

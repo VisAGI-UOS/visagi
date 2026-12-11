@@ -135,8 +135,11 @@ permalink: /members/
 {% if site.data.alumni and site.data.alumni.size > 0 %}
 ### Alumni
 
+{% assign alumni_groups = site.data.alumni | group_by: "group" %}
+{% for g in alumni_groups %}
+{% if g.name != "" %}<p class="alumni-group">{{ g.name }}</p>{% endif %}
 <ul class="alumni-list">
-{% for member in site.data.alumni %}
+{% for member in g.items %}
 <li class="alumni-item">
 <span class="alumni-who"><span class="member_name">{% if member.homepage %}<a href="{{ member.homepage }}" target="_blank" style="color: #005EB8;"><strong>{{ member.name }}</strong><span class="icon-link"></span></a>{% else %}<a style="color: #005EB8;"><strong>{{ member.name }}</strong></a>{% endif %}</span> <span class="alumni-affiliation">({{ member.affiliation }})</span></span>
 <span class="alumni-period">{{ member.period }}</span>
@@ -144,4 +147,5 @@ permalink: /members/
 </li>
 {% endfor %}
 </ul>
+{% endfor %}
 {% endif %}

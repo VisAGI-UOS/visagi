@@ -1,16 +1,19 @@
 # One line per alumnus, shown at the bottom of the Members page.
-# - name:          (required)
+# - group:         (required) heading shown above the list, e.g. Undergraduate Interns
+#   name:          (required)
 #   homepage:      (optional) link on the name
 #   affiliation:   (required) e.g. CS @ UoS
 #   period:        (required) e.g. 2025.06 ~ 2026.03
 #   achievement:   (optional) e.g. Co-First Author of WACV 2027
 
-- name: Wonjun Heo
+- group: Undergraduate Interns
+  name: Wonjun Heo
   affiliation: Math @ UoS
   period: 2025.03 ~ 2026.08
   achievement: Coauthor of ACCV 2026
 
-- name: Junyong Lhim
+- group: Undergraduate Interns
+  name: Junyong Lhim
   affiliation: CS @ UoS
   period: 2025.06 ~ 2026.03
   achievement: Co-First Author of WACV 2027
