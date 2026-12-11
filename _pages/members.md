@@ -138,8 +138,7 @@ permalink: /members/
 <ul class="alumni-list">
 {% for member in site.data.alumni %}
 <li class="alumni-item">
-<span class="alumni-name">{% if member.homepage %}<a href="{{ member.homepage }}" target="_blank">{{ member.name }}<span class="icon-link"></span></a>{% else %}{{ member.name }}{% endif %}</span>
-<span class="alumni-affiliation">{{ member.affiliation }}</span>
+<span class="alumni-who"><span class="member_name">{% if member.homepage %}<a href="{{ member.homepage }}" target="_blank" style="color: #005EB8;"><strong>{{ member.name }}</strong><span class="icon-link"></span></a>{% else %}<a style="color: #005EB8;"><strong>{{ member.name }}</strong></a>{% endif %}</span> <span class="alumni-affiliation">({{ member.affiliation }})</span></span>
 <span class="alumni-period">{{ member.period }}</span>
 {% if member.achievement %}<span class="alumni-achievement">{{ member.achievement }}</span>{% endif %}
 </li>

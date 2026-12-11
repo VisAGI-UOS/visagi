@@ -5,6 +5,11 @@
 #   period:        (required) e.g. 2025.06 ~ 2026.03
 #   achievement:   (optional) e.g. Co-First Author of WACV 2027
 
+- name: Wonjun Heo
+  affiliation: Math @ UoS
+  period: 2025.03 ~ 2026.08
+  achievement: Coauthor of ACCV 2026
+
 - name: Junyong Lhim
   affiliation: CS @ UoS
   period: 2025.06 ~ 2026.03

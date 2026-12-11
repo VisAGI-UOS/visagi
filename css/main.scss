@@ -141,38 +141,45 @@ pubtit {
 
 .alumni-item {
 	display: grid;
-	grid-template-columns: 190px 170px 170px 1fr;
-	column-gap: 16px;
-	align-items: baseline;
-	padding: 9px 4px;
+	grid-template-columns: 330px 170px 1fr;
+	column-gap: 20px;
+	align-items: center;
+	padding: 10px 4px;
 	border-bottom: 1px solid #eee;
 	line-height: 1.4;
 }
 
-.alumni-name {
-	font-weight: bold;
-	color: #005EB8;
-}
-.alumni-name a { color: #005EB8; }
-
-.alumni-affiliation { font-style: italic; }
-
-.alumni-period {
+.alumni-affiliation {
+	margin-left: 2px;
 	color: #888;
+	font-style: italic;
+}
+
+/* period as a small date badge */
+.alumni-period {
+	justify-self: start;
+	padding: 2px 10px;
+	border-radius: 12px;
+	background: #f2f4f7;
+	color: #666;
+	font-size: 14px;
 	font-variant-numeric: tabular-nums;
 	white-space: nowrap;
 }
 
-.alumni-achievement { color: #666; }
+/* achievement with an accent bar */
+.alumni-achievement {
+	padding-left: 10px;
+	border-left: 3px solid #005EB8;
+	color: #555;
+}
 
 @media (max-width: 767px) {
 	.alumni-item {
-		display: block;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 6px 10px;
 	}
-	.alumni-item > span:not(:first-child)::before {
-		content: "\00B7";
-		margin: 0 6px;
-		color: #bbb;
-		font-style: normal;
-	}
+	.alumni-who { flex-basis: 100%; }
 }
