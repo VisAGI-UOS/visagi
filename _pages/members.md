@@ -132,40 +132,17 @@ permalink: /members/
 {% endif %}
 
 
-{% assign number_printed = 0 %}
-{% for member in site.data.alumni %}
-
-{% if number_printed == 0 %}
+{% if site.data.alumni and site.data.alumni.size > 0 %}
 ### Alumni
-{% endif %}
 
-{% assign even_odd = number_printed | modulo: 4 %}
-
-{% if even_odd == 0 %}
-<div class="row">
-{% endif %}
-
-<div class="col-sm-3 clearfix">
-  <p style="margin-bottom: 3px;">
-  {% if member.homepage != null %}
-  <span class="member_name"><a href="{{ member.homepage }}" target="_blank" style="color: #005EB8;">**{{ member.name }}**<span class="icon-link"></span></a></span><br/>
-  {% else %}
-  <span class="member_name"><a style="color: #005EB8;">**{{ member.name }}**</a></span><br/>
-  {% endif %}
-  </p>
-  <span class="degree_year" style="font-style: italic;">{{ member.degree }}, {{ member.year }}</span><br/>
-  <span class="career" style="color: #888;">{{ member.career }}</span> 
-</div>
-
-{% assign number_printed = number_printed | plus: 1 %}
-
-{% if even_odd == 3 %}
-</div>
-{% endif %}
-
+<ul class="alumni-list">
+{% for member in site.data.alumni %}
+<li class="alumni-item">
+<span class="alumni-name">{% if member.homepage %}<a href="{{ member.homepage }}" target="_blank">{{ member.name }}<span class="icon-link"></span></a>{% else %}{{ member.name }}{% endif %}</span>
+<span class="alumni-affiliation">{{ member.affiliation }}</span>
+<span class="alumni-period">{{ member.period }}</span>
+{% if member.achievement %}<span class="alumni-achievement">{{ member.achievement }}</span>{% endif %}
+</li>
 {% endfor %}
-
-{% assign even_odd = number_printed | modulo: 4 %}
-{% if even_odd != 0 %}
-</div>
+</ul>
 {% endif %}

@@ -130,3 +130,49 @@ pubtit {
 	color: #666;
 	content: "\e9cb";
 }
+
+/* Alumni: one compact line per person */
+.alumni-list {
+	list-style: none;
+	padding: 0;
+	margin: 4px 0 40px;
+	border-top: 1px solid #e5e5e5;
+}
+
+.alumni-item {
+	display: grid;
+	grid-template-columns: 190px 170px 170px 1fr;
+	column-gap: 16px;
+	align-items: baseline;
+	padding: 9px 4px;
+	border-bottom: 1px solid #eee;
+	line-height: 1.4;
+}
+
+.alumni-name {
+	font-weight: bold;
+	color: #005EB8;
+}
+.alumni-name a { color: #005EB8; }
+
+.alumni-affiliation { font-style: italic; }
+
+.alumni-period {
+	color: #888;
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}
+
+.alumni-achievement { color: #666; }
+
+@media (max-width: 767px) {
+	.alumni-item {
+		display: block;
+	}
+	.alumni-item > span:not(:first-child)::before {
+		content: "\00B7";
+		margin: 0 6px;
+		color: #bbb;
+		font-style: normal;
+	}
+}

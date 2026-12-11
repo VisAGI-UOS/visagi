@@ -1,5 +1,11 @@
-# - name: 
-#   homepage:
-#   degree:
-#   year: 
-#   career: 
+# One line per alumnus, shown at the bottom of the Members page.
+# - name:          (required)
+#   homepage:      (optional) link on the name
+#   affiliation:   (required) e.g. CS @ UoS
+#   period:        (required) e.g. 2025.06 ~ 2026.03
+#   achievement:   (optional) e.g. Co-First Author of WACV 2027
+
+- name: Junyong Lhim
+  affiliation: CS @ UoS
+  period: 2025.06 ~ 2026.03
+  achievement: Co-First Author of WACV 2027
