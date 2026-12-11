@@ -183,9 +183,18 @@ pubtit {
 
 /* achievement with an accent bar */
 .alumni-achievement {
+	white-space: nowrap;
 	padding-left: 10px;
 	border-left: 3px solid #005EB8;
 	color: #555;
+}
+
+/* fallback for browsers without subgrid: fixed-width columns */
+@supports not (grid-template-columns: subgrid) {
+	.alumni-list { display: block; }
+	.alumni-item { display: flex; align-items: center; }
+	.alumni-who { flex: 0 0 300px; }
+	.alumni-period { flex: 0 0 auto; margin-right: 24px; }
 }
 
 @media (max-width: 767px) {
